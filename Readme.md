@@ -22,7 +22,6 @@ I'm **Ayush Pandey** (`PandeyJI-9`) from India — building custom Android kerne
 | [**extreme-kernel-manager**](https://github.com/PandeyJI-9/extreme-kernel-manager) | EKM — companion Android app for managing EXTREME++ kernel | `Kotlin` |
 | [**Dolby-Atmos-Port-F4**](https://github.com/PandeyJI-9/Dolby-Atmos-Port-F4) | Dolby Atmos audio port for POCO F4 (`munch`) | `Kotlin` |
 | [**Nexuspoof-module**](https://github.com/PandeyJI-9/Nexuspoof-module) | Android root module | `Shell` |
-| [**Cloud-ssd-on-Android**](https://github.com/PandeyJI-9/Cloud-ssd-on-Android) | Cloud storage shell script utility for Android | `Shell` |
 
 ## Experiments & Just Testing
 
@@ -33,6 +32,7 @@ I'm **Ayush Pandey** (`PandeyJI-9`) from India — building custom Android kerne
 | [**ApexNet_AI**](https://github.com/PandeyJI-9/ApexNet_AI) | Pure AI web experiment | `HTML` • `JS` |
 | [**ApexNet.ai-Lite**](https://github.com/PandeyJI-9/ApexNet.ai-Lite) | Lightweight AI test / imagination experiment | `HTML` • `JS` |
 | [**Aura-gallery-**](https://github.com/PandeyJI-9/Aura-gallery-) | Just for testing — experimental Android gallery app | `Kotlin` |
+| [**Cloud-ssd-on-Android**](https://github.com/PandeyJI-9/Cloud-ssd-on-Android) | Experimental cloud storage shell script for Android | `Shell` |
 
 ## Community & Links
 
@@ -57,6 +57,9 @@ I'm **Ayush Pandey** (`PandeyJI-9`) from India — building custom Android kerne
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PandeyJI-9&show_icons=true&bg_color=0D0F12&title_color=FF5E00&text_color=D4D8DF&icon_color=FF5E00&border_color=23272E" alt="PandeyJI-9 GitHub Stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PandeyJI-9&layout=compact&bg_color=0D0F12&title_color=FF5E00&text_color=D4D8DF&border_color=23272E" alt="PandeyJI-9 Top Languages" height="160" />
+  <p>
+    <img src="https://img.shields.io/github/stars/PandeyJI-9?affiliations=OWNER&style=for-the-badge&color=FF5E00&labelColor=111317&logo=github" alt="Total Stars" />
+    <img src="https://img.shields.io/github/followers/PandeyJI-9?style=for-the-badge&color=8E939C&labelColor=111317&logo=github" alt="Followers" />
+  </p>
+  <img src="https://streak-stats.demolab.com/?user=PandeyJI-9&background=0D0F12&border=23272E&ring=FF5E00&fire=FF5E00&currStreakLabel=FF5E00&sideLabels=D4D8DF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8E939C" alt="PandeyJI-9 GitHub Streak" />
 </div>
