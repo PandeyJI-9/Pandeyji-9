@@ -18,10 +18,10 @@ I'm **Ayush Pandey** (`PandeyJI-9`) from India — building custom Android kerne
 
 | Repository | About | Stack |
 | :--- | :--- | :--- |
-| [**Extreme-PLUS-kernel-munch**](https://github.com/PandeyJI-9/Extreme-PLUS-kernel-munch) | EXTREME++ custom gaming kernel for POCO F4 (`munch`, `sm8250`) | `C` • `Linux` |
-| [**extreme-kernel-manager**](https://github.com/PandeyJI-9/extreme-kernel-manager) | EKM — companion Android app for managing EXTREME++ kernel | `Kotlin` |
-| [**Dolby-Atmos-Port-F4**](https://github.com/PandeyJI-9/Dolby-Atmos-Port-F4) | Dolby Atmos audio port for POCO F4 (`munch`) | `Kotlin` |
-| [**Nexuspoof-module**](https://github.com/PandeyJI-9/Nexuspoof-module) | Android root module | `Shell` |
+| [**Extreme-PLUS-kernel-munch**](https://github.com/PandeyJI-9/Extreme-PLUS-kernel-munch) | EXTREME++ custom gaming kernel for POCO F4 (`munch`, `sm8250`) | `C` • `C++` • `Makefile` • `Shell` • `YAML` |
+| [**extreme-kernel-manager**](https://github.com/PandeyJI-9/extreme-kernel-manager) | EKM — companion Android app for managing EXTREME++ kernel | `Kotlin` • `Java` • `XML` • `Shell` |
+| [**Dolby-Atmos-Port-F4**](https://github.com/PandeyJI-9/Dolby-Atmos-Port-F4) | Dolby Atmos audio port for POCO F4 (`munch`) | `Kotlin` • `C` • `Shell` |
+| [**Nexuspoof-module**](https://github.com/PandeyJI-9/Nexuspoof-module) | Android root module | `Shell` • `C++` |
 
 ## Experiments & Just Testing
 
@@ -29,10 +29,10 @@ I'm **Ayush Pandey** (`PandeyJI-9`) from India — building custom Android kerne
 
 | Repository | About | Stack |
 | :--- | :--- | :--- |
-| [**ApexNet_AI**](https://github.com/PandeyJI-9/ApexNet_AI) | Pure AI web experiment | `HTML` • `JS` |
-| [**ApexNet.ai-Lite**](https://github.com/PandeyJI-9/ApexNet.ai-Lite) | Lightweight AI test / imagination experiment | `HTML` • `JS` |
-| [**Aura-gallery-**](https://github.com/PandeyJI-9/Aura-gallery-) | Just for testing — experimental Android gallery app | `Kotlin` |
-| [**Cloud-ssd-on-Android**](https://github.com/PandeyJI-9/Cloud-ssd-on-Android) | Experimental cloud storage shell script for Android | `Shell` |
+| [**ApexNet_AI**](https://github.com/PandeyJI-9/ApexNet_AI) | Pure AI web experiment | `HTML` • `CSS` • `JS` • `Python` |
+| [**ApexNet.ai-Lite**](https://github.com/PandeyJI-9/ApexNet.ai-Lite) | Lightweight AI test / imagination experiment | `HTML` • `CSS` • `JS` |
+| [**Aura-gallery-**](https://github.com/PandeyJI-9/Aura-gallery-) | Just for testing — experimental Android gallery app | `Kotlin` • `XML` |
+| [**Cloud-ssd-on-Android**](https://github.com/PandeyJI-9/Cloud-ssd-on-Android) | Experimental cloud storage shell script for Android | `Shell` • `Python` |
 
 ## Community & Links
 
@@ -46,11 +46,18 @@ I'm **Ayush Pandey** (`PandeyJI-9`) from India — building custom Android kerne
 
 <p align="left">
   <img src="https://img.shields.io/badge/C-111317?style=flat-square&logo=c&logoColor=FF5E00" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-111317?style=flat-square&logo=cplusplus&logoColor=FF5E00" alt="C++" />
   <img src="https://img.shields.io/badge/Linux%20Kernel-111317?style=flat-square&logo=linux&logoColor=FF5E00" alt="Linux Kernel" />
   <img src="https://img.shields.io/badge/Kotlin-111317?style=flat-square&logo=kotlin&logoColor=FF5E00" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Shell-111317?style=flat-square&logo=gnubash&logoColor=FF5E00" alt="Shell" />
+  <img src="https://img.shields.io/badge/Java-111317?style=flat-square&logo=openjdk&logoColor=FF5E00" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-111317?style=flat-square&logo=python&logoColor=FF5E00" alt="Python" />
+  <img src="https://img.shields.io/badge/Shell%20%2F%20Bash-111317?style=flat-square&logo=gnubash&logoColor=FF5E00" alt="Shell Bash" />
+  <img src="https://img.shields.io/badge/JavaScript-111317?style=flat-square&logo=javascript&logoColor=8E939C" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-111317?style=flat-square&logo=html5&logoColor=8E939C" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-111317?style=flat-square&logo=css3&logoColor=8E939C" alt="CSS3" />
+  <img src="https://img.shields.io/badge/XML-111317?style=flat-square&logo=xml&logoColor=8E939C" alt="XML" />
+  <img src="https://img.shields.io/badge/YAML-111317?style=flat-square&logo=yaml&logoColor=8E939C" alt="YAML" />
   <img src="https://img.shields.io/badge/Android-111317?style=flat-square&logo=android&logoColor=8E939C" alt="Android" />
-  <img src="https://img.shields.io/badge/HTML%20%2F%20JS-111317?style=flat-square&logo=html5&logoColor=8E939C" alt="HTML JS" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-111317?style=flat-square&logo=githubactions&logoColor=8E939C" alt="GitHub Actions" />
 </p>
 
